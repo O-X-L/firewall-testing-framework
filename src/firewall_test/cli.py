@@ -3,6 +3,7 @@ from os import path as os_path
 from sys import path as sys_path
 from sys import exit as sys_exit
 from argparse import ArgumentParser
+from datetime import datetime
 
 # pylint: disable=C0413
 sys_path.append(os_path.dirname(os_path.abspath(__file__)))
@@ -17,7 +18,7 @@ from config import ENV_DEBUG, ENV_VERBOSITY, VERBOSITY_DEBUG, VERBOSITY_DEFAULT,
 def main():
     parser = ArgumentParser(
         prog='Firewall-Testing-Framework (FTF)',
-        description='Simulating traffic over network firewalls. License: MIT. (c) 2025 OXL IT Services'
+        description=f'Simulating traffic over network firewalls. License: MIT. (c) {datetime.now().year} Pascal Rath'
     )
 
     parser.add_argument(

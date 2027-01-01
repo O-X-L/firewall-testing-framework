@@ -7,14 +7,13 @@ name = "firewall-test"
 authors = [
     {name = "Rath Pascal", email = "contact@oxl.at"},
 ]
-description = "OXL Firewall Testing Framework"
+description = "Firewall Testing Framework"
 readme = "README.md"
 requires-python = ">=3.11"
 keywords = ["firewall", "rulesets", "regression-testing", "cicd", "iac", "infrastructure-as-code", "network-security"]
-license = {file = "LICENSE.txt"}
+license = 'MIT'
 classifiers = [
     'Programming Language :: Python :: 3',
-    'License :: OSI Approved :: MIT License',
 ]
 dynamic = ["dependencies", "version"]
 

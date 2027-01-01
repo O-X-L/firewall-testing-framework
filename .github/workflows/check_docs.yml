@@ -21,14 +21,14 @@ jobs:
 
     steps:
       - name: Checkout
-        uses: actions/checkout@v3
+        uses: actions/checkout@v4
         with:
           ref: ${{ github.ref }}
 
       - name: Install python
         uses: actions/setup-python@v4
         with:
-          python-version: '3.11'
+          python-version: '3.13'
 
       - name: Install dependencies
         run: pip install -r docs/requirements.txt > /dev/null
@@ -36,7 +36,7 @@ jobs:
 
       - name: Building docs => failing on errors
         run: |
-          if bash docs/html.sh 2>&1 | grep -q 'ERROR:'
+          if bash docs/html.sh 2>&1 | grep -q 'ERROR|CRITICAL'
           then
             echo 'GOT ERROR ON BUILDING-DOCS: "bash docs/html.sh"'
             exit 1

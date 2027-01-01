@@ -38,7 +38,7 @@ This is also a good way to test your setup at first!
     > usage: Firewall-Testing-Framework (FTF) [-h] -s SRC_IP -d DST_IP [-4 {tcp,udp,icmp,icmpv6}] [-p PORT] [-n] [-v {0,1,2,3,4,silent}] -u {linux_netfilter} -w
     >                                         FILE_INTERFACES -x FILE_ROUTES [-y FILE_ROUTE_RULES] -z FILE_RULESET
     >
-    > Simulating traffic over network firewalls. License: MIT. (c) 2025 OXL IT Services
+    > Simulating traffic over network firewalls. License: MIT. (c) 2027 Pascal Rath
     >
     > options:
     >   -h, --help            show this help message and exit
